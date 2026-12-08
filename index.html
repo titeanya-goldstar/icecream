@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<main class="container">
+
+    <section id="orderSection">
+
+        <h1>Fill out the form to place your ice cream order!</h1>
+
+        <form id="orderForm">
+
+            <div class="form-row">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="flavor">Ice Cream Flavor</label>
+
+                <select id="flavor" name="flavor" required>
+                    <option value="">Please choose an option</option>
+                    <option value="Chocolate">Chocolate</option>
+                    <option value="Vanilla">Vanilla</option>
+                    <option value="Strawberry">Strawberry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+
+                <p>Please choose one:</p>
+
+                <label>
+                    <input type="radio" name="container" value="Cone" required>
+                    Cone
+                </label>
+
+                <label>
+                    <input type="radio" name="container" value="Cup">
+                    Cup
+                </label>
+
+            </div>
+
+            <div class="form-group">
+
+                <p>What toppings would you like?</p>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="Sprinkles">
+                    Sprinkles
+                </label>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="Fruit">
+                    Fruit
+                </label>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="Chocolate">
+                    Chocolate
+                </label>
+
+            </div>
+
+            <button type="submit">Place Order</button>
+
+        </form>
+
+    </section>
+
+    <section id="thankYouSection" hidden>
+
+        <h1>Thank you for your order!</h1>
+
+        <p>Your ice cream order has been received.</p>
+
+        <button type="button" id="orderAgain">
+            Order Again
+        </button>
+
+    </section>
+
+</main>
